@@ -8,6 +8,8 @@ A remote MCP server that rewrites Korean prose in official bullet style (gaejo),
 
 `https://onmunseo.kr/mcp/tidy`
 
+Part of On Document · stars and release news live in the [main repository](https://github.com/on-munseo/on-munseo.github.io)
+
 </div>
 
 Rewrites prose paragraphs in the □ ○ - bullet style of Korean official documents (“~함/~임” endings, one idea per line) (`on_gaejo`), fixes only spelling and spacing errors that are almost certainly wrong (`on_spell`), and replaces translationese, double passives, redundant phrases and hard Sino-Korean words with plain ones (`on_plain`). All rule-based (no AI); after each change, numbers and names are compared with the original, and a sentence that does not match is left as it was.
