@@ -12,6 +12,9 @@ On 문서 묶음의 한 갈래입니다 · 별과 새 소식은 [본 저장소](
 
 </div>
 
+**기관 내부·민감한 문서는 [내 PC 판](https://github.com/on-munseo/on-local)으로** — `npx -y on-munseo-local` 하나로 Claude 데스크톱·Claude Code·Cursor 에 붙고, 읽기·공문서 만들기·서식 채우기·결재 전 점검·개인정보 가리기·쪽 그림을 이 컴퓨터 안에서 합니다. 프로그램이 인터넷을 쓰지 않아 문서가 컴퓨터 밖으로 나가지 않습니다. *Internal documents: use the offline MCP server `npx -y on-munseo-local` — no network use, documents stay on your computer.*
+
+
 서술형 문단을 □ ○ - 개조식(「~함」「~임」 끝맺음, 한 줄 한 생각)으로 바꾸고(`on_gaejo`), 틀린 것이 거의 확실한 맞춤법·띄어쓰기만 고치고(`on_spell`), 번역투·이중 피동·겹말·어려운 한자어를 쉬운 말로 바꿉니다(`on_plain`). AI 없이 규칙으로 하며, 바꾼 뒤 숫자·이름 같은 말을 원문과 다시 맞대어 어긋나면 그 문장은 원문 그대로 둡니다.
 
 이 저장소에는 연결 안내와 설정 파일(플러그인의 작은 띄우개 하나 포함)만 있습니다(웹 화면 없음 — 화면에서 쓰려면 [On 문서 웹 편집기](https://onmunseo.kr/app/)). 서비스의 엔진·서버 코드는 공개하지 않습니다.
